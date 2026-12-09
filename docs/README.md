@@ -40,4 +40,4 @@ The most updated installation instructions can be found [here](https://github.co
 
 | What | How | Values |
 | --- | --- | --- |
-| 1) Support Policy Comparison 2) Support different policy evaluation semantics (see paper) and complex language features (such as obligations, duties, remedies, consequence) | 1) fully fledged comparison of policies, supporting all common ODRL features (85% of features, see KPI for policy editor) 2) experiments comparing different semantics and features  | 1) at least two semantics and two complex features 2) support of ODRL 2.2 (ODRL Lite and Full ODRL) and main semantics from Jaime et al. Evaluation and Comparison Semantics for ODRL, 2025   |
+| Coverage of the ODRL 2.2 language expressible by the editor  | Listing the ODRL 2.2 terms and constructs expressible by the editor and comparing them against the whole ODRL 2.2 language and vocabulary. | >80% (100% of the non-ambiguous part of ODRL according Jaime et al. Evaluation and Comparison Semantics for ODRL, 2025) |
