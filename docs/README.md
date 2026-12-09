@@ -2,7 +2,7 @@
 
 Powered by
 
-[![UoSLOGO](./images/UniSouthampton.png)](https://dips.soton.ac.uk/#home)
+[![UoSLOGO](./images/UniSouthampton2.png)](https://dips.soton.ac.uk/#home)
 
 ## **General Description**
 
