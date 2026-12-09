@@ -3,7 +3,7 @@
 This repository contains the documentation of the Policy Editor tool of the PolicyR objective of the DataPACT project.
 
 Main links:
-* The source code of the tool is available [here]([https://github.com/DATAPACT/ODRL_Editor_Demo_v2])
+* The source code of the tool is available [here](https://github.com/DATAPACT/ODRL_Editor_Demo_v2)
 * The documentation is available in the `docs` subfolder of this repository, containing the following documents:
   * DataPACT tool [README file](docs/README.md)
   * [User Documentation](<docs/User documentation.md>)
