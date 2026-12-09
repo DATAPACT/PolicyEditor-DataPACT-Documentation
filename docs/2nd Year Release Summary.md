@@ -12,9 +12,10 @@ We intend that this work will underpin the creation of a reference editor capabi
 
 Existing ODRL policy edit tooling using ODRL only focus on small subsets of this policy language. 
 
-*** In this release, we have majorly reworked the UI and processing capabilities from the previous DataPACT editor. ***
-Notably, simplified and extended profile support along with dynamic validation and policy output checking
-We also offer extended support for rule specification. Notably full logical refinement/constraint and Duty/Remedy/Consequence support.
+**In this release, we have majorly reworked the UI and processing capabilities from the previous DataPACT editor.**
+
+Notably, we have simplified and extended profile support along with dynamic validation and policy output checking.
+We have also extended support for rule specification. Notably full logical refinement/constraint and Duty/Remedy/Consequence support.
 We have also greatly improved the user configurabilty capablities to allow better seamless integration with user workflows.
 
 
